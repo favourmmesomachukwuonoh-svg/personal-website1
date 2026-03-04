@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: #ffffff;
+margin: auto;
+
+
+}
+.home-section {
+min-height: 77vh;
+display: flex;
+justify-content: center;
+text-align: center;
+     padding: 60px 20px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+.hero {
+min-height: 30vh;
+display: flex;
+justify-content: center;
+text-align: center;
+     padding: 6px 2px;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+.home-content h1{
+font-size: 3rem;
+margin-bottom: 15px
+}
+
+/* Header & Navigation */
+
+header {
+    background: #1e293b;
+    padding: 15px 40px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 600;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    transition: 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #38bdf8;
+}
+
+/* Footer */
+
+footer {
+    background: #1e293b;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Portfolio Section */
+
+.portfolio-section {
+     padding: 60px 40px;
+    max-width: 900px;
+    margin: auto;
+   
+}
+
+
+.portfolio-section h1 {
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 0.9rem;
+    opacity: 0.85;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Contact Section */
+
+.contact-section {
+    padding: 60px 40px;
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.contact-section h1 {
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto;
+    background: #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-family: inherit;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+input:focus,
+textarea:focus {
+    box-shadow: 0 0 0 2px #38bdf8;
+}
+
+button {
+    background: #38bdf8;
+    color: #000000;
+    font-weight: 600;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #0ea5e9;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-top: 15px;
+    }
+
+    nav ul li {
+        margin: 10px 0;
+    }
+
+    .portfolio-section,
+    .contact-section {
+        padding: 40px 20px;
+    }
+
+    form {
+        width: 100%;
+    }
+}
+.about-section {
+    padding: 60px 40px;
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.9;
+}
+
+.about-section h1 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.skills {
+    margin-top: 40px;
+}
+
+.skills ul {
+    list-style: square;
+    padding-left: 20px;
+}

@@ -1,0 +1,36 @@
+<form id="regForm">
+    <input type="text" name="firstName" placeholder="First Name" required><br>
+    <input type="text" name="lastName" placeholder="Last Name" required><br>
+    <input type="email" name="email" placeholder="Email" required><br>
+    <input type="password" name="password" placeholder="Password" required><br>
+    <input type="number" name="age" placeholder="Age"><br>
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other<br>
+
+    <label>Interests:</label>
+    <input type="checkbox" name="interest" value="coding"> Coding
+    <input type="checkbox" name="interest" value="gaming"> Gaming
+    <input type="checkbox" name="interest" value="reading"> Reading
+    <input type="checkbox" name="interest" value="writing"> Writing<br>
+    <button type="submit">Submit</button>
+</form>
+<table border="1" id="summaryTable" style="margin-top: 20px; display:none;">
+    <thead>
+        <tr><th>Field</th><th>Value</th></tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+<script>
+    document.getElementById('regForm').onsubmit = function(e) {
+        e.preventDefault();
+        const data = new FormData(this);
+        let body = "";
+        data.forEach((value, key) => {
+            body += `<tr><td>${key}</td><td>${value}</td></tr>`;
+        });
+        document.getElementById('tableBody').innerHTML = body;
+        document.getElementById('summaryTable').style.display = "table";
+    };
+</script>
